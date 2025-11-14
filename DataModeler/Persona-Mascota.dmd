@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Persona-Mascota" id="39DEE986-A920-577B-90E8-EAAAC7C87456" version="3.5">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:28:56 UTC</createdTime>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>39DEE986-A920-577B-90E8-EAAAC7C87456</designId>
+</OSDM_Design>

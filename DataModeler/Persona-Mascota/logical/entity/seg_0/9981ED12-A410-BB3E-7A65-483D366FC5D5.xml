@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9981ED12-A410-BB3E-7A65-483D366FC5D5" name="Mascota">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:36:36 UTC</createdTime>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<engineerTo>
+<item key="70040C88-7206-D84B-1D70-A62CCE65A5D1" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_Mascota" id="4EDFEB79-DF48-6D25-E0D9-88915B013613">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:36:45 UTC</createdTime>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<engineerTo>
+<item key="70040C88-7206-D84B-1D70-A62CCE65A5D1" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="CF3EF500-AF13-AD9E-6F84-CF8B21A2ABC3">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:37:21 UTC</createdTime>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<engineerTo>
+<item key="70040C88-7206-D84B-1D70-A62CCE65A5D1" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Rut" id="EE674183-413E-3C91-F016-A2720A53AD5A">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:39:27 UTC</createdTime>
+<generatorID>FC7BFC5B-66E4-062E-42DD-FA2BAF05CD78</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<engineerTo>
+<item key="70040C88-7206-D84B-1D70-A62CCE65A5D1" value="true"/>
+</engineerTo>
+<referedAttribute>62113D27-27B1-F29F-DF6B-483C8E1A7C2B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B2543711-7DA9-FA56-280E-EBC55212A0AD" name="Mascota PK">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:37:11 UTC</createdTime>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<engineerTo>
+<item key="70040C88-7206-D84B-1D70-A62CCE65A5D1" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4EDFEB79-DF48-6D25-E0D9-88915B013613</attributeRef>
+<attributeRef>EE674183-413E-3C91-F016-A2720A53AD5A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

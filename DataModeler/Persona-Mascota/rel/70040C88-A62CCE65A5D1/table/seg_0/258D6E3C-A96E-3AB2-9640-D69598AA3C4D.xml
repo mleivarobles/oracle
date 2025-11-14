@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="258D6E3C-A96E-3AB2-9640-D69598AA3C4D" name="Mascota">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:52:18 UTC</createdTime>
+<generatorID>9981ED12-A410-BB3E-7A65-483D366FC5D5</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_Mascota" id="99CA0C5A-FFF8-2239-1240-759F0B42DEDD">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:52:18 UTC</createdTime>
+<generatorID>4EDFEB79-DF48-6D25-E0D9-88915B013613</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nombre" id="A7F57B0E-7C2E-2628-4FB7-575821158FA5">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:52:18 UTC</createdTime>
+<generatorID>CF3EF500-AF13-AD9E-6F84-CF8B21A2ABC3</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Persona_Rut" id="BD6F1661-043D-24E4-DA12-2CF25C4F0E52">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:52:18 UTC</createdTime>
+<generatorID>EE674183-413E-3C91-F016-A2720A53AD5A</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4A82491D-805F-EB4E-F038-A77F534FC20E" referredColumn="183939C4-F744-7DC4-6266-3D884D1EAF3E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="80A40762-8772-B97F-E039-AE24C225B9EA" name="Mascota_Persona_FK">
+<createdBy>mleiva</createdBy>
+<createdTime>2025-11-14 14:52:18 UTC</createdTime>
+<generatorID>FC7BFC5B-66E4-062E-42DD-FA2BAF05CD78</generatorID>
+<ownerDesignName>Persona-Mascota</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD6F1661-043D-24E4-DA12-2CF25C4F0E52"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

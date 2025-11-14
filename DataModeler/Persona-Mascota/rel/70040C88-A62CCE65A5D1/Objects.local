@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.relational.RelationalDesign>
+   <object objectType="Table" objectID="258D6E3C-A96E-3AB2-9640-D69598AA3C4D" name="Mascota" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="70040C88-7206-D84B-1D70-A62CCE65A5D1" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="1753FDCA-729B-59F0-595C-E887D02F974D" name="Persona" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="70040C88-7206-D84B-1D70-A62CCE65A5D1" propertySourceId="" propertyTargetId=""/>
+   <object objectType="FKIndexAssociation" objectID="4A82491D-805F-EB4E-F038-A77F534FC20E" name="Mascota_Persona_FK" seqName="seg_0" containerID="258D6E3C-A96E-3AB2-9640-D69598AA3C4D" refContainerID="1753FDCA-729B-59F0-595C-E887D02F974D" propertyClassName="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" propertyParentId="70040C88-7206-D84B-1D70-A62CCE65A5D1" propertySourceId="1753FDCA-729B-59F0-595C-E887D02F974D" propertyTargetId="258D6E3C-A96E-3AB2-9640-D69598AA3C4D"/>
+</oracle.dbtools.crest.model.design.relational.RelationalDesign>
